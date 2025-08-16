@@ -6,4 +6,4 @@ In the first part, we develop intelligent agents capable of navigating through a
 
 In the second part, we design and implement a **Genetic Algorithm (GA)** to address a real-world optimization problem. By modeling solutions as chromosomes and applying genetic operators such as selection, crossover, and mutation, we demonstrate how evolutionary computation can be used to find efficient solutions under constraints.  
 
-This deliverable combines theory and practice, aiming to highlight the strengths and trade-offs of both approaches in solving complex decision-making problems.  
+This deliverable combines theory and practice, aiming to highlight both approaches in solving complex decision-making problems.  
