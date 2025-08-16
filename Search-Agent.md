@@ -27,6 +27,22 @@ This comparison shows why BFS is more suitable for this problem.
 
 ---
 
+### 🟦 Breadth-First Search (BFS)  
+
+**Breadth-First Search (BFS)** is an uninformed search algorithm that explores all nodes at the current depth level before moving on to the next level. It uses a **FIFO queue** (First-In, First-Out) to manage the frontier of nodes to be explored.  
+
+#### How it works:  
+1. Start with the initial state and place it in the frontier (queue).  
+2. Repeatedly remove the first node from the queue.  
+3. If it is the goal state, return the solution.  
+4. Otherwise, generate all valid successor states and add them to the end of the queue.  
+5. Continue until a solution is found or the frontier is empty.  
+
+#### Why BFS for this problem?  
+In the *Wolf, Sheep, and Cabbage* puzzle, BFS ensures the **shortest sequence of moves** to safely transport all elements across the river. It systematically explores possible states without getting stuck in invalid or looping states, making it the most reliable choice for this scenario.  
+
+---
+
 ### State Space Definition  
 - **States**: represented as a tuple `(wolf, sheep, cabbage, farmer)` where each element can be `'L'` (left bank) or `'R'` (right bank).  
 - **Actions**:  
