@@ -9,7 +9,6 @@
 - [🏗️ Introduction](https://github.com/Manco312/Deliverable1-AI/wiki/Introduction)
 - [🤖 Search Agent](https://github.com/Manco312/Deliverable1-AI/wiki/Search-Agent)
 - [🧬 Genetic Algorithm](https://github.com/Manco312/Deliverable1-AI/wiki/Genetic-Algorithm)
-- [📊 Results](https://github.com/Manco312/Deliverable1-AI/wiki/Results)
 - [👥 Team](https://github.com/Manco312/Deliverable1-AI/wiki/Team)
 
 ---
