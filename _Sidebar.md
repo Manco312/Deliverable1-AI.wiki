@@ -1,4 +1,4 @@
-<img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/123d9f81-caf6-438a-8bb4-775c4bcb045d" />
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/123d9f81-caf6-438a-8bb4-775c4bcb045d" />
 
 ### Sections
 
