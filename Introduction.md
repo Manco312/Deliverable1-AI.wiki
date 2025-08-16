@@ -1,4 +1,4 @@
-## Introduction  
+##🏗️ Introduction  
 
 This project explores two fundamental areas of Artificial Intelligence: **search algorithms** and **genetic algorithms**.  
 
