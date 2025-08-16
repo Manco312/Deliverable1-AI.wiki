@@ -1,6 +1,6 @@
 ## Introduction  
 
-This project explores two fundamental areas of Artificial Intelligence: **search algorithms** and **evolutionary algorithms**.  
+This project explores two fundamental areas of Artificial Intelligence: **search algorithms** and **genetic algorithms**.  
 
 In the first part, we develop intelligent agents capable of navigating through a defined problem space using classical search strategies. Specifically, we implement a **Breadth-First Search (BFS)** agent to solve the well-known *Wolf, Goat, and Cabbage* puzzle, analyzing its behavior in terms of completeness, optimality, and computational cost.  
 
