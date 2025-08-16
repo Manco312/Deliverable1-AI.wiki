@@ -16,7 +16,7 @@ The objective is to move all elements safely to the opposite bank.
 We implemented the **Breadth-First Search (BFS)** algorithm, as it is:  
 - ✅ **Complete**: it always finds a solution if one exists.  
 - ✅ **Optimal**: BFS guarantees the shortest sequence of moves.  
-- ⚠️ **Memory complexity**: proportional to the number of states stored in the frontier (can grow quickly).  
+- ⚠️ **Memory complexity**: proportional to the number of states stored in the frontier (can grow quickly). The advantage in this case is that the problem doesn't require a lot of states to be solved.
 - ⏱️ **Time complexity**: \(O(b^d)\), where *b* is the branching factor and *d* the depth of the solution.  
 
 We compared BFS with **Depth-First Search (DFS)**:  
