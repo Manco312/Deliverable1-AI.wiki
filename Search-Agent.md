@@ -75,3 +75,19 @@ Execution time: 0.000038 seconds
 Number of explored nodes: 9
 ```
 
+## 📊 Analysis and Conclusions  
+
+### Analysis  
+The implementation of the **Breadth-First Search (BFS)** algorithm for the *Wolf, Sheep, and Cabbage* problem allowed us to evaluate key aspects of uninformed search strategies:  
+
+- **Completeness:** BFS always finds a solution when one exists. In our case, it successfully found the valid sequence of crossings that satisfies all constraints.  
+- **Optimality:** Since each move has a uniform cost, BFS guarantees the solution with the **minimum number of moves**.  
+- **Performance:** The algorithm explored a limited number of states due to the small problem space, with low execution time. However, in larger and more complex problems, BFS can become inefficient because of its exponential growth in memory and time requirements.  
+- **Comparison with DFS:** Unlike BFS, Depth-First Search (DFS) may reach invalid states or explore longer paths. Although DFS requires less memory, it does not guarantee optimal solutions for this problem.  
+
+### Conclusions  
+1. BFS proved to be the most appropriate algorithm for the *Wolf, Sheep, and Cabbage* puzzle, ensuring both **solution completeness and optimality**.  
+2. The experiment highlights the trade-off between **optimality and memory consumption**: BFS guarantees optimal paths but at the cost of higher memory usage.  
+3. This problem illustrates how **state space representation and constraints** play a crucial role in AI problem-solving.  
+4. Comparing BFS with DFS reinforces the importance of selecting the right algorithm depending on whether the priority is **optimal solutions** (BFS) or **memory efficiency** (DFS).  
+5. The exercise provided valuable insights into how classical search algorithms can be applied to structured decision-making problems, setting the foundation for more advanced approaches such as heuristic search (e.g., A*).  
