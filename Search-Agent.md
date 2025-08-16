@@ -45,7 +45,7 @@ Our BFS agent produced the following:
 - ⏱️ **Execution time**: measured in seconds.  
 - 📊 **Nodes explored**: total number of states expanded.
 
-`
+```
 Initial state: ('L', 'L', 'L', 'L')
 Action: move_sheep, State: ('L', 'R', 'L', 'R')
 Action: move_farmer, State: ('L', 'R', 'L', 'L')
@@ -57,5 +57,5 @@ Action: move_sheep, State: ('R', 'R', 'R', 'R')
 The farmer successfully transported all items to the other side!
 Execution time: 0.000038 seconds
 Number of explored nodes: 9
-`
+```
 
