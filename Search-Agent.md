@@ -1,6 +1,9 @@
 ## 🤖 Search Agent  
 
-### Problem Selection  
+### Problem Selection
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/1c3e38e1-15fc-4ed1-9d30-73b516f953a8" />
+
 We chose the **Wolf, Sheep, and Cabbage river crossing puzzle**.  
 The farmer must transport a wolf, a sheep, and a cabbage from the left bank to the right bank of a river. The boat can only carry the farmer and one item at a time.  
 
