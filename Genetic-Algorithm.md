@@ -2,7 +2,7 @@
 
 ## 📌 Problem Definition  
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/a03a7bed-e11d-4771-a24f-c129a20c76d4" />
+<img width="1536" height="624" alt="image" src="https://github.com/user-attachments/assets/a03a7bed-e11d-4771-a24f-c129a20c76d4" />
 
 The chosen problem is the **optimization of a weekly workout routine**.  
 The goal is to automatically generate a **7-day schedule** that balances training different muscle groups (Back, Chest, Legs, Arms) while ensuring sufficient rest days and avoiding overtraining.  
